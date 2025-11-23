@@ -1,0 +1,3 @@
+[submodule "DevWorks"]
+	path = DevWorks
+	url = https://codeberg.org/theprivatehomelabber/HackFest3.0x.git
